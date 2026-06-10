@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "950662356804",
+    "project_id": "smart-beer-aju-73aed",
+    "storage_bucket": "smart-beer-aju-73aed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950662356804:android:a67153a5421e8fb1cec111",
+        "android_client_info": {
+          "package_name": "com.example.smart_beer_aju"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxp_SY1eZ6xcNZ_XKBFl3CzygaoXSlDyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
